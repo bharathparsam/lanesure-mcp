@@ -1,0 +1,4 @@
+fastmcp==2.14.5
+mcp==1.30.0
+chroma-mcp==0.2.5
+chromadb==1.5.9

@@ -1,0 +1,98 @@
+{
+  "reviewed_on": "2026-12-19",
+  "basis": "Manually transcribed from supplied policy wordings, Schedules A/B and add-on wording. No scenario answers are encoded. Source changes require rule review.",
+  "source_sha256": {
+    "01_Policy_Wording_Private_Car_v4.pdf": "e044b765689587d880a45976bf66f326fc9e853e8d78143de9f22332abbdec6d",
+    "02_Policy_Wording_Private_Car_v3.pdf": "d90ab3dd57cd397508d9ad4fdef0b4944cca76a156f18bf69672c50442b53bc6",
+    "15_Policy_Wording_Private_Car_v5.pdf": "40357bf24616ea1197ec5b61946893e8ccbc87411c6d4c79e94e48d41cf091b5",
+    "03_Addon_Covers_Wording.pdf": "7c379e3ada13f3de2809d9ad9b97e205a6fd644702fe7c068acf1dd0da2e4322",
+    "05_Surveyor_Guidelines.pdf": "929c412d783fcf7385a6e301436da940a7f7955af9c0bc0ca4553407cf34c7e7"
+  },
+  "addons_file": "03_Addon_Covers_Wording.pdf",
+  "materials_file": "05_Surveyor_Guidelines.pdf",
+  "engine_threshold_cc": 1500,
+  "total_loss_threshold": "0.75",
+  "zd_max_age_months": 60,
+  "zd_claim_limit": 2,
+  "zd_excluded_materials": [
+    "tyre",
+    "tube",
+    "battery"
+  ],
+  "material_rates": {
+    "plastic": "0.40",
+    "rubber": "0.40",
+    "nylon": "0.40",
+    "tyre": "0.50",
+    "tube": "0.50",
+    "battery": "0.50",
+    "fibreglass": "0.30",
+    "glass": "0"
+  },
+  "metal_bands": [
+    {
+      "through_months": 6,
+      "rate": "0"
+    },
+    {
+      "through_months": 12,
+      "rate": "0.05"
+    },
+    {
+      "through_months": 24,
+      "rate": "0.10"
+    },
+    {
+      "through_months": 36,
+      "rate": "0.15"
+    },
+    {
+      "through_months": 48,
+      "rate": "0.25"
+    },
+    {
+      "through_months": 60,
+      "rate": "0.35"
+    },
+    {
+      "through_months": 120,
+      "rate": "0.40"
+    },
+    {
+      "through_months": 100000,
+      "rate": "0.50"
+    }
+  ],
+  "versions": [
+    {
+      "version": "v3",
+      "file": "02_Policy_Wording_Private_Car_v3.pdf",
+      "start_from": "2025-04-01",
+      "start_through": "2026-09-30",
+      "deductible_small": 1000,
+      "deductible_large": 2000,
+      "plastic_rate": "0.50",
+      "consumables_cap": null
+    },
+    {
+      "version": "v4",
+      "file": "01_Policy_Wording_Private_Car_v4.pdf",
+      "start_from": "2026-10-01",
+      "start_through": "2026-12-14",
+      "deductible_small": 1500,
+      "deductible_large": 2500,
+      "plastic_rate": "0.40",
+      "consumables_cap": null
+    },
+    {
+      "version": "v5",
+      "file": "15_Policy_Wording_Private_Car_v5.pdf",
+      "start_from": "2026-12-15",
+      "start_through": "2026-12-31",
+      "deductible_small": 1500,
+      "deductible_large": 2500,
+      "plastic_rate": "0.40",
+      "consumables_cap": 5000
+    }
+  ]
+}
